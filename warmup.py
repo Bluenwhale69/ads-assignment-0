@@ -1,9 +1,16 @@
+
 def sum_even(numbers: list) -> int:
     """Return the sum of all even integers in the list.
     Return 0 if the list is empty or has no even numbers.
     """
-    # TODO (Commit 2): Implement this function
-    pass
+    total = 0
+
+    for num in numbers:
+        if num % 2 == 0:
+            total += num
+
+    return total
+
 
 
 class BankAccount:
